@@ -703,7 +703,7 @@ public abstract class BookEditScreenMixin extends Screen {
         if (this.unsigned && this.pageList != null) {
             //clear empty pages
             while (this.pageList.size() > 1) {
-                NbtString pageTag = (NbtString) this.pageList.remove(this.pageList.size() - 1);
+                NbtString pageTag = (NbtString) this.pageList.get(this.pageList.size() - 1);
 
                 if (pageTag.value != null && !pageTag.value.isEmpty()) {
                     break;
